@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# IDE & Editor Files
+
+.vscode/
+.idea/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+
+# Local Database / Cache Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Power BI Temporary Files
+*.pbi.local
